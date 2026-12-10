@@ -5,29 +5,29 @@
 class Ante < Formula
   desc "Terminal-based AI agent system"
   homepage "https://github.com/AntigmaLabs/ante"
-  version "0.4.4"
+  version "0.4.5"
 
   user_agent = [HOMEBREW_USER_AGENT_CURL, ENV["HOMEBREW_ANTE_UPDATER"]].compact.join(" ")
 
   on_macos do
     on_arm do
-      url "https://download.ante.run/releases/v0.4.4/ante-v0.4.4-darwin-arm64.tar.gz", user_agent: user_agent
-      sha256 "16661907efab4bfb0402b81da0fcb6ec38cb21346e98066589126d0c422d4482"
+      url "https://download.ante.run/releases/v0.4.5/ante-v0.4.5-darwin-arm64.tar.gz", user_agent: user_agent
+      sha256 "a1f1180ff9ffde539ab553818c3c1119e979ce102b424132c7489bdc3611c955"
     end
     on_intel do
-      url "https://download.ante.run/releases/v0.4.4/ante-v0.4.4-darwin-x86_64.tar.gz", user_agent: user_agent
-      sha256 "9674289df5524c9d7d98ba662389913cad548680b29508153ad6d1f913ff8b6f"
+      url "https://download.ante.run/releases/v0.4.5/ante-v0.4.5-darwin-x86_64.tar.gz", user_agent: user_agent
+      sha256 "6c8e225731a0cae8616c096b9b8f750744e128f218c6956ccd664bd6f6688d4b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://download.ante.run/releases/v0.4.4/ante-v0.4.4-linux-arm64-musl.tar.gz", user_agent: user_agent
-      sha256 "8bdaa7ee0cfb1768cfe75c98066fdfad7a387fd1772c886c727f96f7c649e1f7"
+      url "https://download.ante.run/releases/v0.4.5/ante-v0.4.5-linux-arm64-musl.tar.gz", user_agent: user_agent
+      sha256 "5fa307d4fea565eca60aa121a3f04fe3c9f98a8f6d79f492ebb5f661ecb00953"
     end
     on_intel do
-      url "https://download.ante.run/releases/v0.4.4/ante-v0.4.4-linux-x86_64-musl.tar.gz", user_agent: user_agent
-      sha256 "64f0d0e86bed8a07d5832b92cdd56fe4d08d836f79b692fb9d4684c436724de1"
+      url "https://download.ante.run/releases/v0.4.5/ante-v0.4.5-linux-x86_64-musl.tar.gz", user_agent: user_agent
+      sha256 "f740e681fbbe8f5c092c43344bce4e6bddece96f18dddcb0b0274301cd6b8a36"
     end
   end
 
